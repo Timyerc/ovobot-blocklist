@@ -1,0 +1,17 @@
+||weixin.qq.com^
+||wx.qq.com^
+||short.weixin.qq.com^
+||long.weixin.qq.com^
+||szshort.weixin.qq.com^
+||szlong.weixin.qq.com^
+||mp.weixin.qq.com^
+||res.wx.qq.com^
+||dl.wechat.com^
+||wxapp.tc.qq.com^
+||wxsnsdy.wxs.qq.com^
+||wxsnsdythumb.wxs.qq.com^
+||wx.qlogo.cn^
+||wx.tenpay.com^
+||payapp.weixin.qq.com^
+||szminorshort.weixin.qq.com^
+||szminorslong.weixin.qq.com^
